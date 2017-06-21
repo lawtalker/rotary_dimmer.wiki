@@ -29,7 +29,7 @@ For L* <= 8,
 
 For L* > 8, 
 
-    Y = (L* + 16) / 116 * Yn
+    Y = ((L* + 16) / 116)^3 * Yn
 
 In the first formula, for low brightness, (8 / (6 / 29)^3) is approximately 903.3 (reported incorrectly across the internet as 902.3). (The first formula is a straight line from 0 to the Y value for L* = 8 with the second formula.)
 
