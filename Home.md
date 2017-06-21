@@ -1,6 +1,6 @@
 A few things that are perhaps worthy of note...
 
-# Incremental Rotary Encoders
+# Incremental rotary encoders
 An incremental rotary encoder is an interesting beast.  As the encoder is rotated, two switches toggle repeatedly between on and off. The cycles are offset, such that the switches cycle through the pattern 00-01-11-10 repeatedly. This is called quadrature encoding. Many encoders also "click" into detents in certain spots - typically once per quadrature cycle, but sometimes twice per cycle. If you track the last read state and the current state (and do so quickly enough), you can easily detect whether the encoder has been rotated, and if so which way.  You likely only should be interested in patterns that result in the encoder being in a detent. Depending on the encoder, there will be a different number of detents per full rotation of encoder (for example, the encoder I used for this project has 20 detents per rotation).
 
 Note that in the real world, there will be some "bounce" in the switch contacts, resulting in false readings unless something is done to debounce the switches. The debouncing can be done in hardware or software. In this project, I debounced in software.
